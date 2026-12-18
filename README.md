@@ -1,11 +1,19 @@
 # Alex Candela — Portfolio
 
-Portfolio personal de **Alex Candela**, desarrollador web Full Stack.
+Personal portfolio of **Alex Candela**, full stack web developer (Laravel & Angular) with hands-on warehouse and logistics experience.
 
-💼 **LinkedIn:** [Alex Candela](https://www.linkedin.com/in/alex-candela-b31956228/)
+**Live:** https://myportfolio-nu-lilac.vercel.app/
 
-💻 **GitHub:** [alexcandela](https://github.com/alexcandela)
+## Stack
+Static single page: HTML, CSS and vanilla JavaScript. Spanish / English toggle, no build step. Deployed on Vercel.
 
----
+## Run locally
+Open `index.html` in a browser, or serve the folder:
 
-*Curioso por naturaleza, meticuloso por elección.*
+```bash
+npx serve .
+```
+
+## Links
+- LinkedIn: [Alex Candela](https://www.linkedin.com/in/alex-candela-b31956228/)
+- GitHub: [alexcandela](https://github.com/alexcandela)

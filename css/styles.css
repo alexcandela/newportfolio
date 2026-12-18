@@ -664,3 +664,38 @@ main { padding-top: 72px; }
   }
   .section.reveal-ready { opacity: 1; transform: none; }
 }
+
+/* Availability, project links and visible contact email */
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #5f7a65;
+  font-size: 11px;
+  font-weight: 600;
+}
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px 4px 0;
+}
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid #c9c9c4;
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+  transition: border-color .2s ease;
+}
+.project-links a:hover { border-color: var(--ink); }
+.project-links i { font-size: 10px; }
+.contact-email {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  user-select: all;
+}
